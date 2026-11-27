@@ -121,6 +121,16 @@ By studying changes in brain activity during BCI training, we hope to make these
 
 ## 💬 Participate in MindRun
 
+<div align="center" class="fade-in" style="margin: 30px auto; max-width: 640px; padding: 24px 28px; border-radius: 12px; border: 2px solid rgba(47,164,231,0.35); background: rgba(47,164,231,0.08);">
+  <p style="font-size: 1.3em; font-weight: 700; color: #2fa4e7; margin-bottom: 10px;">🏁 Recruitment is closed</p>
+  <p style="margin-bottom: 0;">Recruitment for this round of MindRun has ended. Thank you to everyone who signed up!<br>
+  We hope to see you in the next recruitment round or in one of our future experiments.</p>
+</div>
+
+{% comment %}
+  Participation form hidden while recruitment is closed.
+  To reopen: delete the "Recruitment is closed" box above and this comment wrapper.
+
 <p>If you’d like to <strong>take part</strong> in the project or if you have any <strong>questions</strong>, click below to open the participation form (If you have difficulty opening it, here is the <a href="https://forms.gle/hSGPTxBsRvjKjajB9" target="_blank">link</a>). You’ll be contacted as soon as possible.</p>
 
 <p><strong><u>If you are interested, please complete the form as soon as possible.</u></strong> If you applied through the VBL website, <strong><u>you have 24 hours from your VBL application to complete the form</u></strong>; after that, your place may be offered to another participant.</p>
@@ -141,6 +151,7 @@ By studying changes in brain activity during BCI training, we hope to make these
     Loading…
   </iframe>
 </div>
+{% endcomment %}
 
 ---
 
